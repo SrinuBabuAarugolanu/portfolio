@@ -1,0 +1,631 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="A. Srinu Babu — Data Analyst, Power BI Developer & Data Science Enthusiast. B.Tech CSE (Data Science) graduate. Portfolio showcasing skills, projects & certifications." />
+  <meta name="author" content="A. Srinu Babu" />
+  <meta name="keywords" content="Srinu Babu, Data Analyst, Power BI Developer, Python Developer, SQL, Machine Learning, Portfolio, B.Tech Data Science" />
+  <meta property="og:title" content="A. Srinu Babu — Data Analyst & Power BI Developer Portfolio" />
+  <meta property="og:description" content="Hire-ready B.Tech graduate specializing in Data Analytics, Power BI, Python, SQL and Machine Learning." />
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <title>A. Srinu Babu — Data Analyst & Power BI Developer</title>
+</head>
+<body>
+  <!-- Animated background -->
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="bg-orb bg-orb-1" aria-hidden="true"></div>
+  <div class="bg-orb bg-orb-2" aria-hidden="true"></div>
+
+  <!-- ============== NAVIGATION ============== -->
+  <header class="nav" id="nav">
+    <div class="container nav-inner">
+      <a href="#home" class="logo" aria-label="ASB home">
+        <span class="logo-mark">ASB</span>
+        <span class="logo-dot"></span>
+      </a>
+      <nav class="nav-links" id="navLinks" aria-label="Primary">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#academics">Academics</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#certifications">Certifications</a>
+        <a href="#resume">Resume</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="icon-btn" id="themeToggle" aria-label="Toggle theme" title="Toggle theme">
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        </button>
+        <button class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ============== HERO ============== -->
+    <section id="home" class="hero">
+      <div class="container hero-inner">
+        <div class="hero-badge reveal">
+          <span class="pulse-dot"></span> Available for Onsite • Remote • Hybrid
+        </div>
+        <h1 class="hero-title reveal">
+          Hi, I'm <span class="grad-text">A. Srinu Babu</span><br />
+          I build with <span class="type-wrap"><span id="typed"></span><span class="caret">|</span></span>
+        </h1>
+        <p class="hero-sub reveal">
+          B.Tech graduate in Computer Science (Data Science) with a passion for turning raw data into
+          decisions. I help teams ship dashboards, ML prototypes and data products that move the needle.
+        </p>
+        <div class="hero-cta reveal">
+          <a href="#contact" class="btn btn-primary">Hire Me</a>
+          <a href="assets/resume/Resume_Srinu_Babu.pdf" download class="btn btn-ghost">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="18" height="18"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/></svg>
+            Download Resume
+          </a>
+          <a href="#projects" class="btn btn-outline">View Projects</a>
+        </div>
+        <div class="hero-socials reveal">
+          <a href="https://github.com/SrinuBabuAarugolanu" target="_blank" rel="noopener" aria-label="GitHub">
+            <svg viewBox="0 0 24 24" fill="currentColor" width="22" height="22"><path d="M12 .5C5.7.5.5 5.7.5 12c0 5.1 3.3 9.4 7.8 10.9.6.1.8-.3.8-.6v-2c-3.2.7-3.9-1.5-3.9-1.5-.5-1.3-1.3-1.7-1.3-1.7-1.1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.8-1.6-2.6-.3-5.3-1.3-5.3-5.8 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.2 0 0 1-.3 3.3 1.2 1-.3 2-.4 3-.4s2 .1 3 .4c2.3-1.5 3.3-1.2 3.3-1.2.6 1.7.2 2.9.1 3.2.8.8 1.2 1.8 1.2 3.1 0 4.5-2.7 5.5-5.3 5.8.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6 4.5-1.5 7.8-5.8 7.8-10.9C23.5 5.7 18.3.5 12 .5z"/></svg>
+          </a>
+          <a href="https://www.linkedin.com/in/srinu-aarugolanu-aa4a2727a/" target="_blank" rel="noopener" aria-label="LinkedIn">
+            <svg viewBox="0 0 24 24" fill="currentColor" width="22" height="22"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.02-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.95v5.66H9.36V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.45v6.29zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45z"/></svg>
+          </a>
+          <a href="mailto:srinuaarugolanu16@gmail.com" aria-label="Email">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="22" height="22"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>
+          </a>
+        </div>
+        <div class="hero-stats reveal">
+          <div class="stat"><span class="stat-num" data-count="8.54">0</span><span class="stat-lbl">CGPA</span></div>
+          <div class="stat"><span class="stat-num" data-count="15">0</span><span class="stat-lbl">Skills</span></div>
+          <div class="stat"><span class="stat-num" data-count="2">0</span><span class="stat-lbl">Projects</span></div>
+          <div class="stat"><span class="stat-num" data-count="10">0</span><span class="stat-lbl">Certifications</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============== ABOUT ============== -->
+    <section id="about" class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">01 — About</span>
+          <h2>Curious mind. <span class="grad-text">Data-driven heart.</span></h2>
+        </div>
+        <div class="about-grid">
+          <div class="glass card reveal">
+            <h3>Biography</h3>
+            <p>I'm Srinu Babu Aarugolanu, a final-year B.Tech student in Computer Science Engineering (Data Science) at Sasi Institute of Technology and Engineering. I love discovering patterns hidden in data and translating them into clean visuals and reliable models.</p>
+          </div>
+          <div class="glass card reveal">
+            <h3>Education</h3>
+            <ul class="timeline">
+              <li><strong>B.Tech CSE (Data Science)</strong><span>Sasi IT&E · 2022–2026 · CGPA 8.54</span></li>
+              <li><strong>Intermediate (MPC)</strong><span>Sri Chaitanya Jr. College · 2020–2022 · 86%</span></li>
+            </ul>
+          </div>
+          <div class="glass card reveal">
+            <h3>Career Goals</h3>
+            <p>To join a forward-thinking team where I can grow as a Data Analyst / ML Engineer, ship measurable impact, and keep learning every day.</p>
+          </div>
+          <div class="glass card reveal">
+            <h3>Strengths</h3>
+            <div class="chips">
+              <span>Analytical Thinking</span><span>Fast Learner</span><span>Storytelling with Data</span><span>Ownership</span><span>Collaboration</span>
+            </div>
+          </div>
+          <div class="glass card reveal">
+            <h3>Technical Interests</h3>
+            <div class="chips">
+              <span>Predictive Modeling</span><span>BI Dashboards</span><span>NLP</span><span>Computer Vision</span><span>SQL Optimization</span><span>JAVA Developer</span>
+            </div>
+          </div>
+          <div class="glass card reveal">
+            <h3>Growth Journey</h3>
+            <p>From writing my first Python script to deploying a CNN-based radiology tool — every project is a step toward building products that matter.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============== ACADEMICS ============== -->
+    <section id="academics" class="section alt">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">02 — Academic Performance</span>
+          <h2>Consistent. <span class="grad-text">Upward trajectory.</span></h2>
+        </div>
+
+        <div class="metric-grid">
+          <div class="glass metric reveal">
+            <span class="metric-label">Current CGPA</span>
+            <span class="metric-value" data-count="8.54">0</span>
+            <span class="metric-sub">/ 10 · B.Tech CSE (DS)</span>
+          </div>
+          <div class="glass metric reveal">
+            <span class="metric-label">XII Percentage</span>
+            <span class="metric-value" data-count="86">0<span>%</span></span>
+            <span class="metric-sub">Sri Chaitanya · MPC</span>
+          </div>
+          <div class="glass metric reveal">
+            <span class="metric-label">Degree</span>
+            <span class="metric-value small">B.Tech</span>
+            <span class="metric-sub">Data Science · 2022–2026</span>
+          </div>
+          <div class="glass metric reveal">
+            <span class="metric-label">Status</span>
+            <span class="metric-value small">Job Ready</span>
+            <span class="metric-sub">Open to immediate joining</span>
+          </div>
+        </div>
+
+        <div class="academics-grid">
+          <div class="glass card reveal">
+            <h3>Semester-wise Performance</h3>
+            <!-- Easy to update: edit data-sgpa values -->
+            <div class="chart" id="semChart">
+              <div class="bar" data-sgpa="8.7" style="--h:87%"><span>S1</span><b>8.7</b></div>
+              <div class="bar" data-sgpa="8.4" style="--h:84%"><span>S2</span><b>8.4</b></div>
+              <div class="bar" data-sgpa="8.5" style="--h:85%"><span>S3</span><b>8.5</b></div>
+              <div class="bar" data-sgpa="8.6" style="--h:86%"><span>S4</span><b>8.6</b></div>
+              <div class="bar" data-sgpa="8.7" style="--h:87%"><span>S5</span><b>8.7</b></div>
+              <div class="bar" data-sgpa="8.8" style="--h:88%"><span>S6</span><b>8.8</b></div>
+              <div class="bar" data-sgpa="8.9" style="--h:89%"><span>S7</span><b>8.9</b></div>
+              <div class="bar" data-sgpa="10" style="--h:100%"><span>S8</span><b>10</b></div>
+            </div>
+          </div>
+
+          <div class="glass card reveal">
+            <h3>Subject Performance</h3>
+            <ul class="bar-list">
+              <li><label>Data Structures</label><div class="track"><span style="--p:80%"></span></div><b>80</b></li>
+              <li><label>DBMS / SQL</label><div class="track"><span style="--p:85%"></span></div><b>85</b></li>
+              <li><label>Machine Learning</label><div class="track"><span style="--p:80%"></span></div><b>80</b></li>
+              <li><label>Statistics</label><div class="track"><span style="--p:75%"></span></div><b>75</b></li>
+              <li><label>Python Programming</label><div class="track"><span style="--p:94%"></span></div><b>94</b></li>
+              <li><label>Data Visualization</label><div class="track"><span style="--p:87%"></span></div><b>87</b></li>
+            </ul>
+          </div>
+
+          <div class="glass card reveal span-2">
+            <h3>Achievement Highlights</h3>
+            <div class="highlight-grid">
+              <div class="hl"><b>Top 10%</b><span>of Data Science batch</span></div>
+              <div class="hl"><b>8.54</b><span>Cumulative CGPA</span></div>
+              <div class="hl"><b>2+</b><span>Hands-on ML Projects</span></div>
+              <div class="hl"><b>10+</b><span>Certifications earned</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============== SKILLS ============== -->
+    <section id="skills" class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">03 — Skills</span>
+          <h2>A toolkit built for <span class="grad-text">real data problems.</span></h2>
+        </div>
+
+        <div class="filters reveal" role="tablist">
+          <button class="chip active" data-filter="all">All</button>
+          <button class="chip" data-filter="lang">Languages</button>
+          <button class="chip" data-filter="data">Data & BI</button>
+          <button class="chip" data-filter="ml">ML / Stats</button>
+          <button class="chip" data-filter="tools">Tools</button>
+          <button class="chip" data-filter="soft">Soft Skills</button>
+        </div>
+
+        <div class="skills-grid" id="skillsGrid">
+          <div class="glass skill" data-cat="lang"><span>Python</span><div class="track"><span style="--p:90%"></span></div><b>90%</b></div>
+          <div class="glass skill" data-cat="lang"><span>Java</span><div class="track"><span style="--p:80%"></span></div><b>80%</b></div>
+          <div class="glass skill" data-cat="lang"><span>SQL</span><div class="track"><span style="--p:80%"></span></div><b>80%</b></div>
+          <div class="glass skill" data-cat="data"><span>Power BI</span><div class="track"><span style="--p:85%"></span></div><b>85%</b></div>
+          <div class="glass skill" data-cat="data"><span>Excel</span><div class="track"><span style="--p:85%"></span></div><b>85%</b></div>
+          <div class="glass skill" data-cat="data"><span>Pandas</span><div class="track"><span style="--p:89%"></span></div><b>89%</b></div>
+          <div class="glass skill" data-cat="data"><span>NumPy</span><div class="track"><span style="--p:85%"></span></div><b>85%</b></div>
+          <div class="glass skill" data-cat="data"><span>Matplotlib</span><div class="track"><span style="--p:82%"></span></div><b>82%</b></div>
+          <div class="glass skill" data-cat="data"><span>Data Visualization</span><div class="track"><span style="--p:87%"></span></div><b>87%</b></div>
+          <div class="glass skill" data-cat="data"><span>Data Cleaning</span><div class="track"><span style="--p:90%"></span></div><b>90%</b></div>
+          <div class="glass skill" data-cat="data"><span>EDA</span><div class="track"><span style="--p:80%"></span></div><b>80%</b></div>
+          <div class="glass skill" data-cat="ml"><span>Machine Learning</span><div class="track"><span style="--p:75%"></span></div><b>75%</b></div>
+          <div class="glass skill" data-cat="ml"><span>Statistics</span><div class="track"><span style="--p:77%"></span></div><b>77%</b></div>
+          <div class="glass skill" data-cat="tools"><span>Git</span><div class="track"><span style="--p:75%"></span></div><b>75%</b></div>
+          <div class="glass skill" data-cat="tools"><span>GitHub</span><div class="track"><span style="--p:88%"></span></div><b>88%</b></div>
+          <div class="glass skill" data-cat="tools"><span>VS Code</span><div class="track"><span style="--p:90%"></span></div><b>90%</b></div>
+          <div class="glass skill" data-cat="soft"><span>Problem Solving</span><div class="track"><span style="--p:92%"></span></div><b>92%</b></div>
+          <div class="glass skill" data-cat="soft"><span>Communication</span><div class="track"><span style="--p:85%"></span></div><b>85%</b></div>
+          <div class="glass skill" data-cat="soft"><span>Teamwork</span><div class="track"><span style="--p:88%"></span></div><b>88%</b></div>
+          <div class="glass skill" data-cat="soft"><span>Leadership</span><div class="track"><span style="--p:80%"></span></div><b>80%</b></div>
+          <div class="glass skill" data-cat="soft"><span>Analytical Thinking</span><div class="track"><span style="--p:90%"></span></div><b>90%</b></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============== PROJECTS ============== -->
+    <section id="projects" class="section alt">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">04 — Projects</span>
+          <h2>Things I've built. <span class="grad-text">Lessons I've learned.</span></h2>
+        </div>
+
+        <div class="projects-grid">
+          <article class="glass project reveal">
+            <div class="proj-cover proj-cover-1">
+              <span class="proj-tag">AI · Healthcare</span>
+            </div>
+            <div class="proj-body">
+              <h3>AI Radiology Copilot</h3>
+              <p class="proj-summary">An interactive web tool that analyzes MRI scans and predicts disease characteristics using CNNs — built to assist radiologists with faster triage.</p>
+              <details>
+                <summary>More details</summary>
+                <p><strong>Problem:</strong> Manual MRI triage is slow and inconsistent across reviewers.</p>
+                <p><strong>Features:</strong> Image upload, CNN-based prediction, confidence score, clean clinician-friendly UI.</p>
+                <p><strong>Achievements:</strong> Higher predictive accuracy than baseline ML models; Flask deployment with reproducible pipeline.</p>
+              </details>
+              <div class="badges">
+                <span>Python</span><span>CNN</span><span>Flask</span><span>HTML/CSS</span>
+              </div>
+              <div class="proj-actions">
+                <a class="btn btn-sm btn-outline" href="https://github.com/SrinuBabuAarugolanu" target="_blank" rel="noopener">GitHub</a>
+                <a class="btn btn-sm btn-ghost" href="#" aria-disabled="true">Live Demo (soon)</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="glass project reveal">
+            <div class="proj-cover proj-cover-2">
+              <span class="proj-tag">Web · Personal</span>
+            </div>
+            <div class="proj-body">
+              <h3>Personal Portfolio Website</h3>
+              <p class="proj-summary">The site you're on now — a responsive, accessible, animated portfolio built entirely with vanilla HTML, CSS and JavaScript.</p>
+              <details>
+                <summary>More details</summary>
+                <p><strong>Features:</strong> Dark/light theme, typing animation, scroll reveal, glassmorphism, certificate filtering, form validation.</p>
+                <p><strong>Goal:</strong> Showcase skills & projects to recruiters with a polished, fast-loading experience.</p>
+              </details>
+              <div class="badges">
+                <span>HTML5</span><span>CSS3</span><span>JavaScript</span>
+              </div>
+              <div class="proj-actions">
+                <a class="btn btn-sm btn-outline" href="https://github.com/SrinuBabuAarugolanu" target="_blank" rel="noopener">GitHub</a>
+                <a class="btn btn-sm btn-ghost" href="#home">Live Demo</a>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="proj-stats reveal">
+          <div class="glass stat-card"><b data-count="2">0</b><span>Projects Shipped</span></div>
+          <div class="glass stat-card"><b data-count="5">0</b><span>Technologies Used</span></div>
+          <div class="glass stat-card"><b data-count="1000">0</b><span>+ Lines of Code</span></div>
+          <div class="glass stat-card"><b data-count="100">0<span>%</span></b><span>Open Source</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============== CERTIFICATIONS ============== -->
+    <section id="certifications" class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">05 — Certifications</span>
+          <h2>Always <span class="grad-text">learning more.</span></h2>
+        </div>
+
+        <div class="cert-controls reveal">
+          <input type="search" id="certSearch" placeholder="Search certifications..." aria-label="Search certifications" />
+          <div class="filters">
+            <button class="chip active" data-cert="all">All</button>
+            <button class="chip" data-cert="data">Data</button>
+            <button class="chip" data-cert="prog">Programming</button>
+            <button class="chip" data-cert="bi">BI / Viz</button>
+            <button class="chip" data-cert="web">Web</button>
+          </div>
+        </div>
+
+        <div class="cert-grid" id="certGrid">
+          <!-- 10 placeholder cert cards. Replace data attributes & content as needed. -->
+          <article class="glass cert" data-cat="prog" data-title="Python - CodeChef">
+            <div class="cert-thumb">Python</div>
+            <h4>Python</h4><span>CodeChef · 2024</span>
+          </article>
+
+          <!-- AI Skills -->
+<article class="glass cert" data-cat="data" data-title="AI Skills" data-file="assets/certificates/AI skills MS.pdf">
+    <div class="cert-thumb">AI</div>
+    <h4>AI Skills</h4>
+    <span>Microsoft</span>
+</article>
+
+<!-- AIML -->
+<article class="glass cert" data-cat="data" data-title="AIML" data-file="assets/certificates/aiml eduskills.pdf">
+    <div class="cert-thumb">AIML</div>
+    <h4>Artificial Intelligence & Machine Learning</h4>
+    <span>EduSkills</span>
+</article>
+
+<!-- Android Developer -->
+<article class="glass cert" data-cat="prog" data-title="Android Developer" data-file="assets/certificates/android developer eduskills.pdf">
+    <div class="cert-thumb">Android</div>
+    <h4>Android Developer</h4>
+    <span>EduSkills</span>
+</article>
+
+<!-- Data Structures in C -->
+<article class="glass cert" data-cat="prog" data-title="Data Structures in C" data-file="assets/certificates/Data Structures in c.pdf">
+    <div class="cert-thumb">DSA</div>
+    <h4>Data Structures in C</h4>
+    <span>Programming</span>
+</article>
+
+<!-- DS Foundation -->
+<article class="glass cert" data-cat="data" data-title="Data Science Foundation" data-file="assets/certificates/DS foundation.pdf">
+    <div class="cert-thumb">DS</div>
+    <h4>Data Science Foundation</h4>
+    <span>Data Science</span>
+</article>
+
+<!-- Nyeras Internship -->
+<article class="glass cert" data-cat="data" data-title="Data Science Internship" data-file="assets/certificates/DS intern nyeras.pdf">
+    <div class="cert-thumb">Intern</div>
+    <h4>Data Science Internship</h4>
+    <span>Nyeras</span>
+</article>
+
+<!-- SkillDzire Internship -->
+<article class="glass cert" data-cat="data" data-title="Data Science Internship SkillDzire" data-file="assets/certificates/DS skilldzire.pdf">
+    <div class="cert-thumb">SD</div>
+    <h4>Data Science Internship</h4>
+    <span>SkillDzire</span>
+</article>
+
+<!-- Front End CSS -->
+<article class="glass cert" data-cat="web" data-title="Front End CSS" data-file="assets/certificates/FrontEnd CSS.pdf">
+    <div class="cert-thumb">CSS</div>
+    <h4>Front End CSS</h4>
+    <span>Web Development</span>
+</article>
+
+<!-- Front End HTML -->
+<article class="glass cert" data-cat="web" data-title="Front End HTML" data-file="assets/certificates/FrontEnd HTML.pdf">
+    <div class="cert-thumb">HTML</div>
+    <h4>Front End HTML</h4>
+    <span>Web Development</span>
+</article>
+
+<!-- GenAI Workshop -->
+<article class="glass cert" data-cat="data" data-title="Generative AI Workshop" data-file="assets/certificates/GenAI Workshop.png">
+    <div class="cert-thumb">GenAI</div>
+    <h4>Generative AI Workshop</h4>
+    <span>Workshop</span>
+</article>
+
+<!-- IJCRT Publication -->
+<article class="glass cert" data-cat="data" data-title="Research Paper Publication" data-file="assets/certificates/IJCRT_Paper_publish.pdf">
+    <div class="cert-thumb">Paper</div>
+    <h4>Research Paper Publication</h4>
+    <span>IJCRT</span>
+</article>
+
+<!-- MongoDB -->
+<article class="glass cert" data-cat="data" data-title="MongoDB" data-file="assets/certificates/Mongodb.pdf">
+    <div class="cert-thumb">MongoDB</div>
+    <h4>MongoDB</h4>
+    <span>Database</span>
+</article>
+
+<!-- Power BI -->
+<article class="glass cert" data-cat="bi" data-title="Power BI" data-file="assets/certificates/powerbi.pdf">
+    <div class="cert-thumb">Power BI</div>
+    <h4>Power BI</h4>
+    <span>Business Intelligence</span>
+</article>
+
+<!-- Salesforce -->
+<article class="glass cert" data-cat="prog" data-title="Salesforce Developer" data-file="assets/certificates/salesforce developer.pdf">
+    <div class="cert-thumb">SFDC</div>
+    <h4>Salesforce Developer</h4>
+    <span>Salesforce</span>
+</article>
+
+<!-- MongoDB Infosys -->
+<article class="glass cert" data-cat="data" data-title="MongoDB Certificate Infosys" data-file="assets/certificates/mongodb certificate infosys.pdf">
+    <div class="cert-thumb">Mongo</div>
+    <h4>MongoDB Certificate</h4>
+    <span>Infosys Springboard</span>
+</article>
+        </div>
+      </div>
+
+      <!-- Certificate modal -->
+      <div class="modal" id="certModal" role="dialog" aria-modal="true" aria-hidden="true">
+        <div class="modal-backdrop" data-close></div>
+        <div class="modal-panel glass">
+          <button class="modal-close" data-close aria-label="Close">×</button>
+          <div class="modal-thumb">
+    <img id="modalImage"
+         class="modal-image"
+         src=""
+         alt="Certificate">
+</div>
+          <h3 id="modalTitle">Certificate</h3>
+          <p id="modalMeta">Issuer · Date</p>
+          <p class="muted">Add the certificate image to <code>assets/certificates/</code> and reference it in <code>script.js</code>.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============== ACHIEVEMENTS ============== -->
+    <section id="achievements" class="section alt">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">06 — Achievements</span>
+          <h2>Small wins. <span class="grad-text">Compounding fast.</span></h2>
+        </div>
+        <div class="ach-grid">
+          <div class="glass ach reveal"><b>Academic</b><p>Maintained 8.54 CGPA across B.Tech CSE (Data Science).</p></div>
+          <div class="glass ach reveal"><b>Project</b><p>Built CNN-based radiology copilot outperforming baseline ML.</p></div>
+          <div class="glass ach reveal"><b>Technical</b><p>Shipped end-to-end BI dashboards with Power BI & SQL.</p></div>
+          <div class="glass ach reveal"><b>Learning</b><p>Completed Data Science internship at SkillDzire (2025).</p></div>
+          <div class="glass ach reveal"><b>Community</b><p>Open-source contributions on GitHub across data projects.</p></div>
+          <div class="glass ach reveal"><b>Growth</b><p>10+ certifications across Python, BI, ML & Web.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============== RESUME ============== -->
+    <section id="resume" class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">07 — Resume</span>
+          <h2>One page. <span class="grad-text">Everything you need.</span></h2>
+        </div>
+        <div class="resume-wrap">
+          <div class="glass resume-card reveal">
+            <div class="resume-preview">
+  <div class="resume-cover">
+    <div class="resume-icon">📄</div>
+
+    <h3>A. Srinu Babu</h3>
+
+    <p>Professional Resume</p>
+
+    <span>Data Analytics • Python • SQL • Power BI</span>
+  </div>
+</div>
+            <div class="resume-meta">
+              <h3>A. Srinu Babu — Resume</h3>
+              <p class="muted">B.Tech CSE (Data Science) · Updated 2026</p>
+              <div class="resume-stats">
+                <div><b data-count="15">0</b><span>Skills</span></div>
+                <div><b data-count="2">0</b><span>Projects</span></div>
+                <div><b data-count="10+">0</b><span>Certifications</span></div>
+              </div>
+              <div class="resume-actions">
+                <a class="btn btn-primary" href="assets/resume/Resume_Srinu_Babu.pdf" download>Download Resume</a>
+                <a class="btn btn-outline" href="assets/resume/Resume_Srinu_Babu.pdf" target="_blank" rel="noopener">View Resume</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============== HIRE ME ============== -->
+    <section id="hire" class="section alt">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">08 — Why Hire Me</span>
+          <h2>Ready to <span class="grad-text">create impact from day one.</span></h2>
+        </div>
+        <div class="hire-grid">
+          <div class="glass card reveal"><h3>Key Strengths</h3><p>Strong analytical mindset, comfort with ambiguity, and a bias for shipping clean, well-documented work.</p></div>
+          <div class="glass card reveal"><h3>Technical Expertise</h3><p>Python, SQL, Power BI, Pandas, NumPy, Matplotlib, ML fundamentals and modern Git workflows.</p></div>
+          <div class="glass card reveal"><h3>Adaptability</h3><p>Comfortable across onsite, remote and hybrid setups. I ramp up quickly on new stacks and domains.</p></div>
+          <div class="glass card reveal"><h3>Quick Learner</h3><p>Self-driven learner with 10+ certifications and continuous upskilling in data & ML.</p></div>
+          <div class="glass card reveal span-2"><h3>Availability</h3><p>Available for immediate joining — open to Data Analyst, Power BI Developer, Python Developer, SQL Developer and ML / Data Science roles.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============== CONTACT ============== -->
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">09 — Contact</span>
+          <h2>Let's <span class="grad-text">build something together.</span></h2>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-info">
+            <a class="glass info reveal" href="mailto:srinuaarugolanu16@gmail.com">
+              <b>Email</b><span>srinuaarugolanu16@gmail.com</span>
+            </a>
+            <a class="glass info reveal" href="tel:+919515454113">
+              <b>Phone</b><span>+91 95154 54113</span>
+            </a>
+            <a class="glass info reveal" href="https://www.linkedin.com/in/srinu-aarugolanu-aa4a2727a/" target="_blank" rel="noopener">
+              <b>LinkedIn</b><span>/in/srinu_aarugolanu</span>
+            </a>
+            <a class="glass info reveal" href="https://github.com/SrinuBabuAarugolanu" target="_blank" rel="noopener">
+              <b>GitHub</b><span>/SrinuBabuAarugolanu</span>
+            </a>
+          </div>
+
+          <form class="glass contact-form reveal" id="contactForm" novalidate>
+            <div class="field">
+              <label for="cf-name">Full Name</label>
+              <input id="cf-name" name="name" type="text" required minlength="2" />
+              <small class="error" data-for="name"></small>
+            </div>
+            <div class="field">
+              <label for="cf-email">Email</label>
+              <input id="cf-email" name="email" type="email" required />
+              <small class="error" data-for="email"></small>
+            </div>
+            <div class="field">
+              <label for="cf-subject">Subject</label>
+              <input id="cf-subject" name="subject" type="text" required minlength="3" />
+              <small class="error" data-for="subject"></small>
+            </div>
+            <div class="field">
+              <label for="cf-message">Message</label>
+              <textarea id="cf-message" name="message" rows="5" required minlength="10"></textarea>
+              <small class="error" data-for="message"></small>
+            </div>
+            <button type="submit" class="btn btn-primary">Send Message</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============== FOOTER ============== -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>
+        <a href="#home" class="logo"><span class="logo-mark">ASB</span><span class="logo-dot"></span></a>
+        <p class="muted">Portfolio of my Achievements.</p>
+      </div>
+      <div>
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#about">About</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#certifications">Certifications</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Connect</h4>
+        <ul>
+          <li><a href="https://github.com/SrinuBabuAarugolanu" target="_blank" rel="noopener">GitHub</a></li>
+          <li><a href="https://www.linkedin.com/in/srinu-aarugolanu-aa4a2727a/" target="_blank" rel="noopener">LinkedIn</a></li>
+          <li><a href="mailto:srinuaarugolanu16@gmail.com">Email</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="container copy">
+      <span>© <span id="year"></span> A. Srinu Babu. Crafted with HTML, CSS & JS.</span>
+    </div>
+  </footer>
+
+  <!-- Toast -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <!-- Back to top -->
+  <button class="to-top" id="toTop" aria-label="Back to top">↑</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
